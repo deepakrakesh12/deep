@@ -9,7 +9,7 @@ A plain HTML/CSS site with no build step, ready for GitHub Pages.
 - `cv.pdf`: your CV (replace it to update).
 
 ## Live site
-https://deepakrakesh12.github.io/deep.github.io/
+https://deepakrakesh12.github.io/deep/
 
 ## Publish on GitHub Pages (reference)
 1. Create a public repository named `<username>.github.io` (or any name; the site then lives under `/<repo-name>/`).
